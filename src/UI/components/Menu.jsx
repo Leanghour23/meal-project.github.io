@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import Menu from "../components/Menu";
 
 function Menu() {
   const [arr, setArr] = useState([]);

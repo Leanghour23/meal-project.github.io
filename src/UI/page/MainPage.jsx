@@ -1,6 +1,6 @@
 import React from 'react'
 import Hero from '../components/Hero'
-import Manu from '../components/manu'
+import Manu from '../components/Menu'
 import Page1 from './Page1'
 import Page2 from './Page2'
 import Page3 from './Page3'
